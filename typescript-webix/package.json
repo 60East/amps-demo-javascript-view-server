@@ -113,6 +113,13 @@
   "overrides": {
     "js-yaml": {
       "argparse": "^2.0.1"
+    },
+    "tslint": {
+      "glob": {
+        ".": "14.0.3",
+        "minimatch": "11.0.2"
+      },
+      "minimatch": "11.0.2"
     }
   }
 }
